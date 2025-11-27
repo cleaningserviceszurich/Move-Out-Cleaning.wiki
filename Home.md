@@ -1,7 +1,7 @@
-# Professional and Hassle-free Lease End of Tenancy Cleaning Service
+# Professional and Hassle-free Lease Move Out Cleaning Service
 Heading towards a new place comes with a tough procedure of the lease-end cleaning. This cleaning is way more different than a regular cleaning as it means meeting strict cleaning standards before handover. [Züriclean](https://zuericlean.com/) is here to provide professional end-of-tenancy cleaning services, ensuring your property remains spotless, fresh, and hygienic. 
 
-## Why End-of-Tenancy Cleaning Matters A Lot
+## Why Move Out Cleaning Matters A Lot
 Moving out, packing, and organizing might feel stressful, but the real task to worry about is final cleaning. A proper cleaning is very important as it's the key to getting your security deposit back. Various factors reflect:
 1. **Protect Your Security Deposit**
 In Switzerland, getting a full deposit back is essential as it's a heavy amount. If your property is properly cleaned, the chance of getting the security amount back increases. It is mandatory to fulfill your landlord’s requirements. 
